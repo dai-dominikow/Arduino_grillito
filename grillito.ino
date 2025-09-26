@@ -1,4 +1,3 @@
-// Lo hice para reirme un rato en la oficina, con un arduino nano, un buzzer piezo activo y un cargador portatil de celular.
 // https://github.com/dai-dominikow 
 // Daiana Dominikow- Sep 2025
 int bichito =5;
